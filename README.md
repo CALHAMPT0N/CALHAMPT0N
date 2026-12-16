@@ -1,26 +1,41 @@
-
-
 <table>
  <tr> 
 <td align="center">
 <div align ="center">
-<img src="https://i.postimg.cc/CxQGrGrH/IMG-20261213-205529.png">
+<img src="https://i.postimg.cc/YqkGyN4f/IMG-20261216-004408.png">
 
-<table>
- <tr> 
-<td align="center">
-<div align ="center">
-
-$\color{#C6C1B7}\text{ㅤㅤㅤㅤㅤㅤㅤㅤ“ 𝘔𝘪𝘨𝘩𝘵 𝘯𝘰𝘵 𝘧𝘦𝘦𝘭 𝘭𝘪𝘬𝘦 𝘪𝘵, }$ 
-
-$\color{#8B8E8C}\text{𝘣𝘶𝘵 𝘵𝘩𝘦𝘴𝘦 𝘢𝘳𝘦 𝘺𝘰𝘶𝘳 𝘨𝘭𝘰𝘳𝘺 𝘥𝘢𝘺𝘴. }$ 
-
-$\color{#555558}\text{𝘛𝘩𝘦 𝘴𝘢𝘭𝘢𝘥 𝘺𝘦𝘢𝘳𝘴, 𝘺𝘰𝘶 𝘬𝘯𝘰𝘸? ”ㅤㅤㅤㅤ}$
- 
 </td>
 </table>
 
-  </td>
+<table align="center" cellpadding="0" cellspacing="0">
+<tr>
+<td width="50%" align="center" valign="middle">
+<img src="https://i.postimg.cc/NGXmnfd5/IMG-20261216-004351.png">
+
+
+
+
+<td width="50%" align="center" valign="middle">
+
+
+   
+
+   $\color{#C7C7C7}\text{ “ 𝘐 𝘨𝘰𝘵 𝘭𝘰𝘵𝘴 𝘰𝘧   }$　
+
+$\color{#8E8E8E}\text{𝘤𝘢𝘴𝘶𝘢𝘭 𝘪𝘯𝘵𝘦𝘳𝘦𝘴𝘵}$　
+
+$\color{#303030}\text{𝘧𝘳𝘰𝘮}$
+
+$\color{#202020}\text{𝘮𝘢𝘵𝘶𝘳𝘦 𝘭𝘢𝘥𝘪𝘦𝘴. ”}$　
+</td>
+</tr>
 </table>
 
+<table>
+ <tr> 
+<td align="center">
+<div align ="center">
+<img src="https://i.postimg.cc/xTRJrkHB/IMG-20261216-004424.png">
 
+</td>
+</table>
